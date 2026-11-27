@@ -1,0 +1,2 @@
+import Link from "next/link";
+export default function PageIntro({eyebrow,title,description}:{eyebrow:string;title:string;description:string}){return <section className="page-intro"><div className="eyebrow"><span/>{eyebrow}</div><h1>{title}</h1><p>{description}</p><div className="page-intro-actions"><Link className="button" href="/get-started">Get started <span aria-hidden="true">↗</span></Link><Link className="text-link" href="/contact">Talk to our team <span aria-hidden="true">↗</span></Link></div></section>}

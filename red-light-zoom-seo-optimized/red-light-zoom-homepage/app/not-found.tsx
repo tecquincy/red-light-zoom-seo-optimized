@@ -1,0 +1,2 @@
+import Link from "next/link";import {SiteShell} from "../components/SiteChrome";
+export default function NotFound(){return <SiteShell><main id="main-content" className="not-found"><span>404</span><h1>This page isn’t on the map.</h1><p>The address may be incorrect, or the page may have moved. Head back to a page that exists.</p><div><Link className="button" href="/">Back to homepage <span>↗</span></Link><Link className="text-link" href="/contact">Contact us</Link></div></main></SiteShell>}
